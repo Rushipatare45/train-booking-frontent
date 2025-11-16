@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/train-booking-frontent/static/css/main.a5dc4516.css",
+    "main.js": "/train-booking-frontent/static/js/main.5cd210a8.js",
+    "static/media/banner.png": "/train-booking-frontent/static/media/banner.adbaaeb59d13d49e8fe6.png",
+    "index.html": "/train-booking-frontent/index.html",
+    "main.a5dc4516.css.map": "/train-booking-frontent/static/css/main.a5dc4516.css.map",
+    "main.5cd210a8.js.map": "/train-booking-frontent/static/js/main.5cd210a8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a5dc4516.css",
+    "static/js/main.5cd210a8.js"
+  ]
+}
